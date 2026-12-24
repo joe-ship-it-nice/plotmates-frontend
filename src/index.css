@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f1f5ed;
+  color: #263c2b;
+}
+
+h1 {
+  color: #245c36;
+  margin-bottom: 24px;
+}
+
+h2 {
+  color: #367347;
+}
+
+p {
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: #28743d;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #d8e4d5;
+  margin: 24px 0;
+}
