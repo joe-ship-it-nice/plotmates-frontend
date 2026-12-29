@@ -4,7 +4,7 @@ Plotmates is a React-based social networking application for gardeners to share 
 
 ## Screenshot
 
-![Plotmates Login Page](public/screenshot.png)
+![Plotmates Login Page](./public/screenshot.png)
 
 ## Technologies Used
 
