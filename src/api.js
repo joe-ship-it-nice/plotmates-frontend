@@ -4,7 +4,7 @@ export const ENDPOINTS = {
     signup: `${API_URL}/signup`,
     login: `${API_URL}/login`,
     profile: `${API_URL}/profile`,
-    preferences: `${API_BASE}/preferences`,
+    preferences: `${API_URL}/preferences`,
     users: `${API_URL}/users`,
     growLogs: `${API_URL}/grow_logs`,
     plotmates: `${API_URL}/plotmates`,
